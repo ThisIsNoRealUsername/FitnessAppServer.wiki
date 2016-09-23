@@ -1,3 +1,3 @@
 The FitnessApp.
-the future of fitness
+The future of fitness
 :facepunch: :muscle: :horse: 
